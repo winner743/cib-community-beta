@@ -1,0 +1,1 @@
+window.CIB_CONFIG={"firebase":{"apiKey":"AIzaSyAGIAwLcTaijcy1qw6ziRBaR34IGg6xrcQ","authDomain":"waps-c254a.firebaseapp.com","databaseURL":"https://waps-c254a-default-rtdb.firebaseio.com","projectId":"waps-c254a","storageBucket":"waps-c254a.appspot.com"},"ownerHash":"f4ec7afb2873933765d145a999d2f934eadc9a57ca33aa8922f32526ab7de5b6","video":false};
