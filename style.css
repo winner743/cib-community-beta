@@ -1,0 +1,47 @@
+
+:root{--bg:#0b0d18;--card:#161a2b;--line:#272d47;--text:#eef0fa;--muted:#9aa1bf;--field:#0f1221;--a:#4f46e5;--b:#06b6d4}
+[data-theme=light]{--bg:#f4f4fb;--card:#fff;--line:#e2e0ee;--text:#181a2a;--muted:#5f627c;--field:#f8f7fd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+button{position:relative;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 14px;font-weight:600}
+button.primary{border:0;color:#fff;background:linear-gradient(120deg,var(--a),var(--b))}
+button.danger{border-color:#e5484d;color:#e5484d}
+button.on{border-color:var(--b);color:var(--b)}
+input,textarea,select{width:100%;background:var(--field);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0}
+textarea{resize:vertical;min-height:88px}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+header b{flex:1;font-size:18px}
+.burger{width:44px;height:44px;padding:11px;display:flex;flex-direction:column;justify-content:space-between}
+.burger i{height:3px;border-radius:2px;background:var(--text)}
+aside{position:fixed;z-index:8;top:65px;bottom:0;left:0;width:min(290px,82vw);background:var(--card);border-right:1px solid var(--line);padding:12px;overflow-y:auto;transform:translateX(-102%);transition:transform .3s ease}
+body.open aside{transform:none}
+aside button{display:flex;gap:12px;width:100%;text-align:left;border:0;background:transparent;margin:2px 0}
+aside button.on{background:linear-gradient(120deg,var(--a),var(--b));color:#fff}
+#shade{position:fixed;inset:65px 0 0;z-index:7;background:#0008;opacity:0;pointer-events:none;transition:opacity .3s}
+body.open #shade{opacity:1;pointer-events:auto}
+main{max-width:720px;margin:0 auto;padding:14px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;overflow-wrap:anywhere}
+.hero{border:0;color:#fff;background:linear-gradient(120deg,#4f46e5,#0891b2,#7c3aed,#4f46e5);background-size:300% 300%}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grow{flex:1;min-width:150px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.grid .card{margin:0;text-align:center}
+.grid b{display:block;font-size:24px}
+.avatar{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));object-fit:cover}
+.avatar.big{width:96px;height:96px;font-size:36px}
+.tag{font-size:11px;font-weight:700;border:1px solid var(--b);color:var(--b);border-radius:99px;padding:1px 9px}
+.pre{white-space:pre-wrap;margin:8px 0}
+code{display:block;background:var(--field);border-radius:10px;padding:10px;margin:8px 0;user-select:all;overflow-wrap:anywhere}
+canvas.qr{display:block;width:100%;height:auto;border-radius:12px;margin-top:10px}
+#gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 20%,#2a2470,#0b0d18 70%);color:#eef0fa;text-align:center}
+#gate .box{width:min(380px,100%)}
+#gate button{width:100%;margin-top:10px;padding:13px;background:#ffffff1a;border-color:#ffffff33;color:#fff}
+#splash{position:fixed;inset:0;z-index:40;background:#05060f;transition:opacity .8s;cursor:pointer}
+#splash canvas,#splash video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#splash div{position:relative;inset:auto;margin:18vh auto 0;text-align:center;color:#fff;text-shadow:0 2px 20px #000}
+#splash.gone{opacity:0;pointer-events:none}
+#toast{position:fixed;left:50%;bottom:24px;z-index:45;max-width:90vw;background:var(--text);color:var(--bg);border-radius:12px;padding:10px 16px;transform:translate(-50%,30px);opacity:0;pointer-events:none;transition:.3s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+[hidden]{display:none!important}
