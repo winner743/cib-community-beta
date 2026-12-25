@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4f46e5">
+<title>CIB Community</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"></div>
+<div id="splash"><canvas id="sky"></canvas><div><h1>Welcome to CIB</h1><p>Community Intelligence Bedash</p><p class="muted">Tap to continue</p></div></div>
+<div id="gate"><div class="box">
+  <h1>CIB Community</h1>
+  <p>Sign in to continue.</p>
+  <button id="googleBtn" type="button">Continue with Google</button>
+  <button id="guestBtn" type="button">Continue as guest</button>
+  <p class="muted" id="gateNote"></p>
+</div></div>
+<header>
+  <button class="burger" id="burger" type="button" aria-label="Open or close menu"><i></i><i></i><i></i></button>
+  <b id="title">CIB</b>
+  <span id="who"></span>
+</header>
+<aside id="menu"></aside>
+<div id="shade"></div>
+<main id="main"></main>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
